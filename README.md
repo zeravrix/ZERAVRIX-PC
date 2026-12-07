@@ -8,7 +8,7 @@
 
 [![Official Website](https://img.shields.io/badge/Official%20Website-zeravrix.dev-00D2FF.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://zeravrix.dev/)
 [![Latest Release](https://img.shields.io/badge/Release-v1.7.2-10B981.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zeravrix/ZERAVRIX-PC/releases/tag/v1.7.2)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20Linux%20%7C%20](https://github.com/zeravrix/ZERAVRIX-PC/releases)
+(https://github.com/zeravrix/ZERAVRIX-PC/releases)
 [![Language](https://img.shields.io/badge/Language-Kotlin%2097%25-7F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![UI Framework](https://img.shields.io/badge/UI-Compose%20Desktop%20%2F%20Skia-4285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://github.com/JetBrains/compose-multiplatform)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=for-the-badge)](LICENSE)
