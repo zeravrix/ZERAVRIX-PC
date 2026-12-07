@@ -6,7 +6,7 @@
 
 **High-Performance Native Manga, Manhua & Manhwa Reader for PC**
 
-[![Official Website](https://img.shields.io/badge/Official%20Website-zeravrix.pages.dev-00D2FF.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://zeravrix.pages.dev/)
+[![Official Website](https://img.shields.io/badge/Official%20Website-zeravrix.pages.dev-00D2FF.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://zeravrix.dev/)
 [![Latest Release](https://img.shields.io/badge/Release-v1.7.2-10B981.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zeravrix/ZERAVRIX-PC/releases/tag/v1.7.2)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20Linux%20%7C%20Flatpak-0078D6.svg?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/zeravrix/ZERAVRIX-PC/releases)
 [![Language](https://img.shields.io/badge/Language-Kotlin%2097%25-7F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
